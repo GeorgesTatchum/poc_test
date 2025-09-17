@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "nom": "Tatchum",
+      "prenom": "Georges",
+      "type": "client",
+      "adresse": "Chem. de Gramont",
+      "codePostal": "31200",
+      "pays": "France",
+      "email": "georges363@icloud.com"
+    }
+  ]
+}
